@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ANUSHKAFLIX ❤️</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<!-- PASSWORD SCREEN -->
+
+<div id="password-screen" class="screen active">
+
+<h1 class="logo">ANUSHKAFLIX</h1>
+
+<p class="subtitle">
+    This title is restricted.
+</p>
+
+<input
+    type="password"
+    id="password"
+    placeholder="Enter Access Code"
+>
+
+<button onclick="checkPassword()">
+    Enter
+</button>
+
+<p class="hint">
+    Hint: The day our favorite season started.
+</p>
+
+
+</div>
+
+<!-- PROFILE SCREEN -->
+
+<div id="profile-screen" class="screen">
+
+<h2>Who's Watching?</h2>
+
+<div class="profiles">
+
+    <div class="profile" onclick="openHome()">
+        😎
+        <span>Baby</span>
+    </div>
+
+    <div class="profile" onclick="openHome()">
+        🌹
+        <span>Rose</span>
+    </div>
+
+</div>
+
+</div>
+
+<!-- HOME SCREEN -->
+
+<div id="home-screen">
+
+<section class="hero">
+
+    <div class="overlay">
+
+        <h1>ANUSHKAFLIX</h1>
+
+        <h2>
+            Happy birthday Dr.Anushka Sharma 
+            To the most beautiful woman on planet Earth.
+            
+        </h2>
+
+        <p>
+            From classmates to soulmates❤️.
+        </p>
+
+        <button class="play-btn" onclick="startSlideshow()">
+            ▶ Play
+        </button>
+
+    </div>
+
+</section>
+
+<section class="row-section">
+
+    <h2>Continue Watching</h2>
+
+    <div class="row">
+
+        <div class="card beginning" onclick="showEpisode('beginning')">
+    <span>The Beginning</span>
+</div>
+<div class="card worldmark" onclick="showEpisode('worldmark')">
+    <span>Worldmark</span>
+</div>
+
+<div class="card potato" onclick="showEpisode('potato')">
+    <span>Potato Theory</span>
+</div>
+
+<div class="card eyes" onclick="showEpisode('eyes')">
+    <span>Her Eyes</span>
+</div>
+
+<div class="card dedication" onclick="showEpisode('dedication')">
+    <span>Built Different</span>
+</div>
+
+<div class="card main" onclick="showEpisode('main')">
+    <span>Main Character</span>
+</div>
+
+    </div>
+
+</section>
+
+<section class="birthday birthday-backdrop">
+
+    <h2>🎁 Birthday Premiere</h2>
+
+    <p>
+
+    Happy Birthday Anushka ❤️
+
+    <br><br>
+
+    Happy Birthday Anushka. Today the world gets to celebrate the existence of the most extraordinary woman to have ever walked through my life and I want you to know that every single word I am about to say comes from the deepest and most honest place inside of me. You are not just the most beautiful thing that has ever happened to me. You are the reason I understand what it means to be truly alive.
+
+    <br><br>
+
+     Over these two years and eight months you have given me a kind of joy that I did not know was available to someone like me. You have handed me endless laughter and warmth and a love so unconditional that it has permanently changed the way I see the world and myself inside of it. You are a goddess Dr. Sahiba with a mind that leaves me breathless and a soul so kind and so generous that it humbles me every single day. You are the most stunning woman on this entire earth and I mean that in every possible sense because your beauty goes as deep as your brilliance and your brilliance goes as deep as your heart. Thank you for choosing me. Of everything you could have done with your love you turned and you gave it to me and there is not a moment that passes where I do not feel the miracle of that.
+
+    <br><br>
+
+    Thank you for never stopping believing in me even on the days I forgot to believe in myself. You are my rose.     You are my baby. You are the one thought that makes every hard day softer and every good day golden.
+
+    <br><br>
+
+    You are my one and only true loveand on this day that belongs entirely to you I promise to spend every day  that follows making sure you never forget how deeply and how completely you are loved. Happy Birthday my love.
+
+
+    </p>
+
+</section>
+
+<div id="episode-modal">
+
+    <div class="modal-content">
+
+        <span class="close-btn" onclick="closeEpisode()">
+            ✕
+        </span>
+
+        <h2 id="episode-title"></h2>
+
+        <p id="episode-text"></p>
+
+    </div>
+
+</div>
+<div id="endScreen" style="display:none;" class="end-screen">
+<h1>Happy Birthday Anushka ❤️</h1>
+
+<p>
+    Thank you for every laugh,
+    every memory,
+    every moment.
+
+    You are my favourite chapter.
+</p>
+<button onclick="closeEndScreen()" class="play-btn">
+❤ Back To ANUSHKAFLIX
+</button>
+<button onclick="watchAgain()" class="play-btn">
+            🔄 Watch Again
+        </button>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+<div id="introScreen" class="intro-screen">
+
+<h1>ANUSHKAFLIX ORIGINAL</h1>
+
+</div>
+
+<div id="slideshowModal" class="slideshow-modal">
+
+    <span class="close-slideshow" onclick="closeSlideshow()">
+        ✕
+    </span>
+
+    <img id="slideshowImage" src="" alt="Memory">
+
+</div>
+</body>
+</html>
+
+
+
